@@ -35,6 +35,9 @@ export const metadata: Metadata = {
     description: "输入出发地，查看 15 / 30 / 60 分钟出行可达范围与已收录地点。",
     creator: "@kuhung",
   },
+  other: {
+    "msvalidate.01": "D5EBE19EAD6DFA3CA620B6DBE55405CC",
+  },
 };
 
 const jsonLd = {
