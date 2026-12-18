@@ -1075,7 +1075,7 @@ function IsochroneAppContent() {
             {/* 底部信息 */}
             <div className="text-[10px] text-gray-400 text-center flex justify-between items-center pt-2">
               <span>数据: OpenRouteService</span>
-              <a href="https://kuhung.me/about" className="hover:text-emerald-500">kuhung</a>
+              <a href="https://kuhung.me/?utm_source=keda" target="_blank" rel="noopener noreferrer" className="hover:text-emerald-500">By kuhung.me</a>
             </div>
           </div>
         </div>
