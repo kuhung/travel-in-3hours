@@ -3,7 +3,7 @@ import { minutesToSeconds } from '@/data/isochrone-config';
 import { unstable_cache } from 'next/cache';
 import { snapToGrid } from './grid';
 
-const ORS_BASE_URL = 'https://api.openrouteservice.org/v2';
+const ORS_BASE_URL = 'https://api.heigit.org/openrouteservice/v2';
 
 interface IsochroneRequestParams {
   coordinates: [number, number]; // [lng, lat]
